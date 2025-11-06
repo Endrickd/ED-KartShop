@@ -1,0 +1,133 @@
+/* Style de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fond général avec une image de fond */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;  /* Couleur de fond de la page principale */
+  color: #333; /* Couleur du texte pour le corps de la page */
+  font-size: small;
+  background-image: url(''); /* Remplacez par le chemin de votre image */
+  background-size: cover; /* Couvre toute la page */
+  background-position: center center; /* Centrer l'image */
+  background-attachment: fixed; /* L'image reste fixe lors du défilement */
+}
+
+/* Style de la barre de navigation (barre principale) */
+header {
+  background-color: #333;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+}
+
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Nouvelle barre similaire ajoutée juste après la barre de navigation */
+.navigation-bar {
+  background-color: #333; /* Couleur de fond similaire à la barre de navigation */
+  color: white; /* Texte en blanc */
+  padding: 10px 0;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.navigation-bar p {
+  margin: 0;
+}
+
+/* Style du formulaire */
+form {
+  background-color: beige;
+  width: 390px;
+}
+
+legend {
+  color: red;
+}
+
+/* Style du bouton */
+button {
+  background-color: #FF5722; /* Couleur orange */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #E64A19; /* Couleur plus foncée au survol */
+}
+
+/* Footer - Pied de page */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+
+footer p {
+  margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Style du bouton */
+.cta-btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #FF5722; /* Couleur orange, adapté au karting */
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 50px; /* Coins arrondis pour un effet moderne */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Ombre subtile */
+  transition: all 0.3s ease; /* Transition fluide */
+}
+
+.cta-btn:hover {
+  background-color: #E64A19; /* Change la couleur du bouton au survol */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Ombre plus marquée au survol */
+  transform: translateY(-5px); /* Léger mouvement vers le haut */
+}
+
+.cta-btn:active {
+  background-color: #D84315; /* Couleur encore plus foncée au clic */
+  transform: translateY(0); /* Le bouton revient à sa position initiale */
+}

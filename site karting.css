@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+  }
+  
+  header {
+    background-color: #333;
+    color: rgb(251, 246, 246);
+    padding: 10px 0;
+    text-align: center;
+  }
+  
+  header nav ul {
+    list-style: none;
+  }
+  
+  header nav ul li {
+    display: inline;
+    margin: 0 15px;
+  }
+  
+  header nav ul li a {
+    color: rgb(255, 252, 252);
+    text-decoration: none;
+  }
+  
+  .hero {
+    background: url('karting-banner.jpg') no-repeat center center;
+    background-size: cover;
+    color: rgb(16, 16, 16);
+    text-align: center;
+    padding: 50px 0;
+  }
+  
+  .cta-btn {
+    background-color: #ff4500;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    border-radius: 5px;
+  }
+  
+  .services {
+    text-align: center;
+    padding: 50px 0;
+  }
+  
+  .product-card {
+    display: inline-block;
+    width: 30%;
+    margin: 15px;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .product {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .product img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .add-to-cart {
+    background-color: #ff4500;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    border-radius: 5px;
+  }
+  
+  .cart-item {
+    padding: 10px;
+    background-color: #fff;
+    margin: 10px 0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .total {
+    text-align: center;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+  }
+  
+  footer p {
+    margin: 0;
+  }
+  
+  form input, form textarea, form button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+  }
+  
+  form button {
+    background-color: #ff4500;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+.cta-btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #FF5722; 
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 50px; 
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+  transition: all 0.3s ease; 
+}
+
+.cta-btn:hover {
+  background-color: #E64A19; 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); 
+  transform: translateY(-5px); 
+}
+
+.cta-btn:active {
+  background-color: #D84315; 
+  transform: translateY(0); 
+}
+
+
+img {
+  width: 100%;       
+  height: auto;      
+  max-width: 400px;  
+  object-fit: cover; 
+}

@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;  
+    color: #333;
+    font-size: small;
+    background-image: url('background.jpg'); 
+    background-size: cover; 
+    background-position: center center; 
+    background-attachment: fixed; 
+  }
+  
+  
+  header {
+    background-color: black;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+  }
+  
+  header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header nav ul li {
+    display: inline;
+    margin: 0 15px;
+  }
+  
+  header nav ul li a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .navigation-bar {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  .navigation-bar p {
+    margin: 0;
+  }
+  
+  
+  .section-title {
+    text-align: center;
+    color: #ff5733;
+    margin: 40px 0;
+    font-size: 2em;
+  }
+  
+  
+  .karting-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  
+  .karting-card {
+    background-color: white;
+    width: 30%;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border-radius: 8px;
+  }
+  
+  .karting-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px 8px 0 0;
+  }
+  
+  .karting-info {
+    padding: 20px;
+  }
+  
+  .karting-info h3 {
+    color: #ff5733;
+    margin-bottom: 10px;
+  }
+  
+  .karting-info p {
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  
+  .cta-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #ff5722;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+  }
+  
+  .cta-btn:hover {
+    background-color: #e64a19;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+  }
+  
+  .cta-btn:active {
+    background-color: #d84315;
+    transform: translateY(0);
+  }
+  
+  
+  footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+  }
+  
+  footer p {
+    margin: 0;
+  }
+  

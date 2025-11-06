@@ -1,0 +1,36 @@
+<?php
+class Database {
+    private static $instance = null;
+    private $host = 'localhost';
+    private $dbname = 'formulaire';
+    private $user = 'votre_utilisateur';
+    private $pass = 'votre_mot_de_passe';
+    private $pdo;
+
+    private function __construct() {
+        try {
+            $this->pdo = new PDO(
+                "mysql:host=$this->host;dbname=$this->dbname;charset=utf8mb4",
+                $this->user,
+                $this->pass,
+                [
+                    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+                    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
+                ]
+            );
+        } catch(PDOException $e) {
+            die("Erreur de connexion : " . $e->getMessage());
+        }
+    }
+
+    public static function getInstance() {
+        if (self::$instance === null) {
+            self::$instance = new self();
+        }
+        return self::$instance;
+    }
+
+    public function getPdo() {
+        return $this->pdo;
+    }
+}
